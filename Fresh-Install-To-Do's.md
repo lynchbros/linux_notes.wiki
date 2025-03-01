@@ -1,7 +1,14 @@
+## Run Updates
+
+```bash
+sudo apt upgrade
+sudo apt update
+```
+
 ## Enable Gnome Tweaks
 
 ```bash
-apt install gnome-tweaks
+sudo apt install gnome-tweaks
 ```
 
 ## Enable Better Media Support
