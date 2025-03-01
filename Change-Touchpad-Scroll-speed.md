@@ -1,3 +1,4 @@
+```bash
 sudo su
 
 apt install libinput-tools
@@ -28,3 +29,4 @@ nano /etc/udev/hwdb.d/61-evdev-local.hwdb
 systemd-hwdb update
 
 udevadm trigger /dev/input/event*
+```
