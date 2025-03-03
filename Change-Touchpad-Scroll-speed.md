@@ -62,7 +62,6 @@ Instructions on what to do with this snippet are in /usr/lib/udev/hwdb.d/60-evde
 > example, increase size by doing:
 >     x: 32 x 1.5 = 48
 >     y: 19 x 1.5 = 28.5
-
 > example, decrease size by doing:
 >     x: 32 x 0.8 = 25.6
 >     y: 19 x 0.8 = 15.2
