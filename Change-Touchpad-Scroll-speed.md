@@ -92,7 +92,7 @@ evdev:name:ELAN0504:01 04F3:312B Touchpad:dmi:*svnAcer:*pnSwiftSF314-42**
 > Create new file and paste contents from previous step
 
 ```bash
-sudo vi /etc/udev/hwdb.d/61-evdev-local.hwdb
+sudo nano /etc/udev/hwdb.d/61-evdev-local.hwdb
 ```
 </details>
 
