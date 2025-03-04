@@ -113,3 +113,10 @@ sudo systemd-hwdb update
 sudo udevadm trigger /dev/input/event*
 ```
 </details>
+
+---
+
+<details open><summary><b>Restart Computer</b></summary>
+
+> You should see the difference after you reboot your computer. You may also need to adjust the pointer speed after this
+</details>
