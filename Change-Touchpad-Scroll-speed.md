@@ -69,7 +69,7 @@ Instructions on what to do with this snippet are in /usr/lib/udev/hwdb.d/60-evde
 > Rerun the below command using the new dimensions (round off any decimals)
 
 ```bash
-libinput measure touchpad-size 26x15
+libinput measure touchpad-size 35x22
 ```
 </details>
 
