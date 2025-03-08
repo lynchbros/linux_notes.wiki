@@ -20,7 +20,7 @@ sudo apt install ubuntu-restricted-extras
 ## Install "Extension Manager" from App Center
 > ### Add below extensions
 > - Alphabetical App Grid
-> - Caffeine
+> - ARCMenu
 > - Dash to Panel
 
 ## Install Software Manager
