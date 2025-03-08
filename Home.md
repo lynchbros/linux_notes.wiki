@@ -22,3 +22,7 @@ sudo apt install ubuntu-restricted-extras
 > - Alphabetical App Grid
 > - Caffeine
 > - Dash to Panel
+
+## Install Software Manager
+
+[Flathub Install](https://flathub.org/setup/Ubuntu)
