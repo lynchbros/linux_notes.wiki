@@ -19,10 +19,11 @@ sudo systemctl restart bluetooth
 sudo nano /etc/bluetooth/main.config
 ```
 
-> Uncomment/Update:
+> Uncomment/Update  (use ctrl + w  to search):
 
 ```bash
 MultiProfile=multiple
+ControllerMode = bredr
 ...
 Disable=Headset  <---- Add this
 ``` 
