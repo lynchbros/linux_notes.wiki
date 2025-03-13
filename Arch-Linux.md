@@ -1,26 +1,63 @@
+<details><summary><h2><b>Install the yay AUR Helper</h2></b></summary>
+
+#### Install Git CLI
+
+```bash
+sudo pacman -Syu git
+```
+
+#### Switch to /opt directory
+
+```bash
+cd /opt
+```
+
+#### Clone the yay GitHub repo
+
+```bash
+sudo git clone https://aur.archlinux.org/yay-git.git && cd yay-git
+```
+
+#### Install development tools
+
+```bash
+sudo pacman -S --needed base-devel
+```
+
+#### Build the yay AUR package
+
+```bash
+makepkg -si
+```
+
+#### Upgrade all packages installed with yay
+
+```bash
+sudo yay -Syu
+```
+</details>
+
 <details><summary><h2><b>Enable Bluetooth</h2></b></summary>
 
-> Bluetooth services need to be installed before you can connect Bluetooth devices
-
-### Install bluez to manage bluetooth
+#### Install bluez to manage bluetooth
 
 ``` bash
 yay -Syu install bluez bluez-utils
 ```
 
-### Start the Bluetooth Service
+#### Start the Bluetooth Service
 
 ```bash
 sudo systemctl start bluetooth
 ```
 
-### Setup Bluetooth service to auto-start on reboot
+#### Setup Bluetooth service to auto-start on reboot
 
 ```bash
 systemctl enable bluetooth
 ```
 
-### Install pipewire if not included with OS install
+#### Install pipewire if not included with OS install
 
 ```bash
 sudo pacman -Syu pipewire-pulse
