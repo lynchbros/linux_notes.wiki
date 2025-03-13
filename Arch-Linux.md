@@ -1,4 +1,4 @@
-<details><summary><h1><b>Enable Bluetooth</h1></b></summary>
+<details><summary><h2><b>Enable Bluetooth</h2></b></summary>
 
 > Bluetooth services need to be installed before you can connect Bluetooth devices
 
