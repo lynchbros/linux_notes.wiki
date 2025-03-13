@@ -1,4 +1,4 @@
-# Enable Bluetooth
+<details><summary><h1><b>Enable Bluetooth</h1></b></summary>
 
 > Bluetooth services need to be installed before you can connect Bluetooth devices
 
@@ -25,3 +25,4 @@ systemctl enable bluetooth
 ```bash
 sudo pacman -Syu pipewire-pulse
 ```
+</details>
