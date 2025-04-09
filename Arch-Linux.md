@@ -63,3 +63,19 @@ systemctl enable bluetooth
 sudo pacman -Syu pipewire-pulse
 ```
 </details>
+
+<details><summary><h2><b>Install/Use Brother Scanner ADS-1200</h2></b></summary>
+
+**Install Required Packages**
+
+```bash
+yay -S sane xsane brscan5
+```
+
+**Run Xsane to Scan Docs**
+
+```bash
+xsane (from terminal)
+or find xsane in apps list
+```
+</details>
