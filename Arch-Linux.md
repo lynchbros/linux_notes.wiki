@@ -1,3 +1,12 @@
+<details><summary><h2><b>Basic Arch Linux Actions</h2></b></summary>
+
+**Install App Updates**
+
+``` bash
+sudo pacman -Syu
+```
+</details>
+
 <details><summary><h2><b>Install the yay AUR Helper</h2></b></summary>
 
 **Install Git CLI**
