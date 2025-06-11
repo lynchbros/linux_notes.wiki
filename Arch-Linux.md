@@ -64,6 +64,28 @@ sudo pacman -Syu pipewire-pulse
 ```
 </details>
 
+<details><summary><h2><b>Enable Print Server & Network Printers</h2></b></summary>
+
+**Install CUPS Printing Packages**
+
+```bash
+sudo pacman -S cups
+```
+
+**Install Printer Config Manager**
+
+```bash
+sudo pacman -S system-config-printer
+```
+
+**Enable/Start CUPS Daemon**
+
+```bash
+sudo systemctl enable cups
+sudo systemctl start cups
+```
+</details>
+
 <details><summary><h2><b>Install/Use Brother Scanner ADS-1200</h2></b></summary>
 
 **Install Required Packages**
